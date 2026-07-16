@@ -59,11 +59,6 @@ datalens-ai/
     ├── gemini_narrator.py    # Gemini API integration
     └── report_generator.py   # PDF report builder
 ```
-
-## 📸 Screenshots
-
-> Upload screenshot here after running
-
 ---
 
 Built by **Sohail Akhtar** · BS Computer Science, Sukkur IBA University  
