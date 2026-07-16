@@ -1,0 +1,199 @@
+/* ── Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+/* ── Root tokens ── */
+:root {
+    --bg:        #0F0F1A;
+    --surface:   #16162A;
+    --surface2:  #1E1E38;
+    --accent:    #6C63FF;
+    --accent2:   #48BFE3;
+    --text:      #E0E0F0;
+    --text-muted:#888899;
+    --border:    #2A2A45;
+    --danger:    #E74C3C;
+    --radius:    12px;
+}
+
+/* ── Global reset ── */
+html, body, [class*="css"], .stApp {
+    background-color: var(--bg) !important;
+    color: var(--text) !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* ── Hide Streamlit chrome ── */
+#MainMenu, footer, header { visibility: hidden; }
+.block-container { padding-top: 1.5rem !important; max-width: 1200px !important; }
+
+/* ── Hero ── */
+.hero {
+    padding: 2.5rem 0 2rem 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 2rem;
+}
+.hero-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+.hero-title {
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-size: 3rem !important;
+    font-weight: 700 !important;
+    color: var(--text) !important;
+    margin: 0 !important;
+    line-height: 1.1 !important;
+}
+.accent { color: var(--accent); }
+.hero-sub {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-top: 0.75rem;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+/* ── Section labels ── */
+.section-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    font-weight: 600;
+    margin: 2rem 0 0.75rem 0;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+}
+
+/* ── Demo hint ── */
+.demo-hint {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 2rem;
+    margin-bottom: 0.3rem;
+}
+
+/* ── Metric cards ── */
+.metric-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem 0.75rem;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+.metric-card:hover { border-color: var(--accent); }
+.metric-card.warning { border-color: var(--danger); }
+.metric-icon { font-size: 1.3rem; margin-bottom: 0.3rem; }
+.metric-value {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text);
+}
+.metric-label {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+    letter-spacing: 0.04em;
+}
+
+/* ── Narrative card ── */
+.narrative-card {
+    background: linear-gradient(135deg, var(--surface) 0%, #1A1A35 100%);
+    border: 1px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 2rem;
+    position: relative;
+    margin-top: 0.5rem;
+}
+.narrative-icon {
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+}
+.narrative-text {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: var(--text);
+    white-space: pre-wrap;
+}
+
+/* ── Empty state ── */
+.empty-state {
+    text-align: center;
+    padding: 5rem 2rem;
+    color: var(--text-muted);
+}
+.empty-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.4;
+}
+.empty-text { font-size: 1rem; }
+
+/* ── Buttons ── */
+.stButton > button {
+    background: var(--accent) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    font-family: 'Inter', sans-serif !important;
+    padding: 0.6rem 1.5rem !important;
+    transition: opacity 0.2s !important;
+}
+.stButton > button:hover { opacity: 0.85 !important; }
+
+/* ── File uploader ── */
+[data-testid="stFileUploader"] {
+    border: 2px dashed var(--border) !important;
+    border-radius: var(--radius) !important;
+    background: var(--surface) !important;
+    padding: 1rem !important;
+    transition: border-color 0.2s;
+}
+[data-testid="stFileUploader"]:hover { border-color: var(--accent) !important; }
+
+/* ── Sidebar ── */
+[data-testid="stSidebar"] {
+    background: var(--surface) !important;
+    border-right: 1px solid var(--border) !important;
+}
+.sidebar-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text);
+    padding: 0.5rem 0;
+}
+.logo-dot { color: var(--accent); }
+
+/* ── Selectbox / inputs ── */
+.stSelectbox > div > div,
+.stTextInput > div > div > input {
+    background: var(--surface2) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    color: var(--text) !important;
+}
+
+/* ── Expander ── */
+.streamlit-expanderHeader {
+    background: var(--surface) !important;
+    border-radius: 8px !important;
+    color: var(--text) !important;
+}
+
+/* ── Dataframe ── */
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
